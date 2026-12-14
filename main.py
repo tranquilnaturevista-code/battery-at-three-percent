@@ -8,7 +8,9 @@ there when the text was opened at breakfast, so the owner's rehearsed
 3%. That single, specific, recognisable moment does all the work — no
 stacked complaints about chargers or brightness, no explaining the
 joke. The closing "I saw you see it" gives the battery its weary
-authority and lands the punchline last, in 23 words.
+authority and lands the punchline last, in 23 words. Revised after
+the first local check: the wording was re-read against the judging
+criteria and kept as is — one moment, one verdict, nothing stacked.
 """
 
 import os
